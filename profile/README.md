@@ -8,7 +8,7 @@ on one Linux server and grows to several, all managed from one console.
 
 Tako is currently in public beta (pre-1.0).
 
-Tako is built and maintained by [Octopy](https://octopy.dev)
+Tako is built and maintained by [Octopy ID](https://octopy.dev)
 ([@octopyid](https://github.com/octopyid) on GitHub), a software studio based
 in Indonesia.
 
@@ -21,4 +21,4 @@ in Indonesia.
 
 [gettako.dev](https://gettako.dev) ·
 [Documentation](https://docs.gettako.dev) ·
-[Octopy](https://octopy.dev)
+[Octopy ID](https://octopy.dev)
