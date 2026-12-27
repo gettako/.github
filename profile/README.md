@@ -15,7 +15,7 @@ in Indonesia.
 ## Repositories
 
 - [tako](https://github.com/gettako/tako) — the Tako console and agent
-- [tako-brand](https://github.com/gettako/tako-brand) — logo and brand assets
+- [fugu](https://github.com/gettako/fugu) — optional web application firewall (WAF) module for Tako
 
 ## Links
 
