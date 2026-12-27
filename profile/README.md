@@ -1,3 +1,7 @@
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.octopy.dev/gettako/brand/tako-lockup-horizontal-dark-h128.png"><img src="https://cdn.octopy.dev/gettako/brand/tako-lockup-horizontal-light-h128.png" alt="Tako" width="212"></picture>
+</p>
+
 # Tako
 
 Ship to every server you own.
